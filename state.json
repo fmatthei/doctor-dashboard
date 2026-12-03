@@ -269,7 +269,7 @@
       "doctor": "Camilo Azar (orden)",
       "cadenceMonths": null,
       "cadenceConfirmed": true,
-      "lastVisit": null,
+      "lastVisit": "2026-11-13",
       "booked": null,
       "bookedNote": "",
       "followUp": {
@@ -285,7 +285,7 @@
         "address": "",
         "website": ""
       },
-      "notes": "Control MRI after 2nd PRP for cartilage lesion, right knee."
+      "notes": "Control MRI after 2nd PRP for cartilage lesion, right knee. lastVisit = date of the 2nd PRP (start of the 2-month wait), not a previous MRI."
     },
     {
       "id": "colonoscopia",
