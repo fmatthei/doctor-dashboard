@@ -1,1 +1,2 @@
-COUNT|0
+COUNT|1
+2026-12-12|dayof|Today: Post-op control, orzuelo removal 9:00–13:00 sin hora, piso 2, consulta 15 — llegar directo, CAS La Dehesa (Clínica Alemana)|Nelson Inzulza
