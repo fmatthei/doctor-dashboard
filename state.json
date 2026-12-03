@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:30:12.000Z",
+  "updatedAt": "2026-12-03T13:31:23.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -247,8 +247,8 @@
       "bookedNote": "",
       "followUp": {
         "kind": "date",
-        "date": "2027-01-20",
-        "note": "Control with right-knee MRI results (MRI due ~Jan 13, 2 months after 2nd PRP)."
+        "date": "2027-01-10",
+        "note": "Control with right-knee MRI results (MRI due ~Jan 3, 2 months after 2nd PRP)."
       },
       "snoozeUntil": null,
       "leadDaysOverride": 21,
@@ -258,7 +258,7 @@
         "address": "",
         "website": ""
       },
-      "notes": "No routine cadence — seen as needed. Knee: cartilage lesion & bone oedema. 2nd PRP (platelet infiltration) 2026-11-13; MRI 2 months later, then control with results."
+      "notes": "No routine cadence — seen as needed. Knee: cartilage lesion & bone oedema. 2nd PRP (platelet infiltration) 2026-11-03; MRI 2 months later, then control with results."
     },
     {
       "id": "resonancia-rodilla",
@@ -269,13 +269,13 @@
       "doctor": "Camilo Azar (orden)",
       "cadenceMonths": null,
       "cadenceConfirmed": true,
-      "lastVisit": "2026-11-13",
+      "lastVisit": "2026-11-03",
       "booked": null,
       "bookedNote": "",
       "followUp": {
         "kind": "date",
-        "date": "2027-01-13",
-        "note": "2 months after 2nd PRP (2026-11-13). Bring results to Dr. Azar."
+        "date": "2027-01-03",
+        "note": "2 months after 2nd PRP (2026-11-03). Bring results to Dr. Azar."
       },
       "snoozeUntil": null,
       "leadDaysOverride": 21,
@@ -515,14 +515,14 @@
       "notes": ""
     },
     {
-      "id": "v-trauma-2026-11-13",
-      "date": "2026-11-13",
+      "id": "v-trauma-2026-11-03",
+      "date": "2026-11-03",
       "itemId": "traumatologo",
       "clinic": "Clínica Meds",
       "doctor": "Camilo Azar",
       "reason": "2do PRP (infiltración de plaquetas), rodilla derecha — lesión de cartílago. Indicado por Dr. Camilo Azar; procedimiento realizado por Dr. Rosales.",
       "amount": null,
-      "notes": "Next: MRI ~2027-01-13, then control with results."
+      "notes": "Next: MRI ~2027-01-03 (2 months later), then control with Dr. Azar with the results."
     },
     {
       "id": "v3",
