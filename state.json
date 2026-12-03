@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:26:25.000Z",
+  "updatedAt": "2026-12-03T13:30:12.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -520,7 +520,7 @@
       "itemId": "traumatologo",
       "clinic": "Clínica Meds",
       "doctor": "Camilo Azar",
-      "reason": "2do PRP (infiltración de plaquetas), rodilla derecha — lesión de cartílago.",
+      "reason": "2do PRP (infiltración de plaquetas), rodilla derecha — lesión de cartílago. Indicado por Dr. Camilo Azar; procedimiento realizado por Dr. Rosales.",
       "amount": null,
       "notes": "Next: MRI ~2027-01-13, then control with results."
     },
