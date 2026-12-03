@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:23:46.000Z",
+  "updatedAt": "2026-12-03T13:26:25.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -245,16 +245,47 @@
       "lastVisit": "2026-07-27",
       "booked": null,
       "bookedNote": "",
-      "followUp": null,
+      "followUp": {
+        "kind": "date",
+        "date": "2027-01-20",
+        "note": "Control with right-knee MRI results (MRI due ~Jan 13, 2 months after 2nd PRP)."
+      },
       "snoozeUntil": null,
-      "leadDaysOverride": null,
+      "leadDaysOverride": 21,
       "contact": {
         "phone": "",
         "email": "",
         "address": "",
         "website": ""
       },
-      "notes": "No routine cadence — seen as needed. Knee: cartilage lesion & bone oedema under control."
+      "notes": "No routine cadence — seen as needed. Knee: cartilage lesion & bone oedema. 2nd PRP (platelet infiltration) 2026-11-13; MRI 2 months later, then control with results."
+    },
+    {
+      "id": "resonancia-rodilla",
+      "kind": "exam",
+      "name": "Resonancia rodilla derecha",
+      "spec": "Imagenología",
+      "clinic": "",
+      "doctor": "Camilo Azar (orden)",
+      "cadenceMonths": null,
+      "cadenceConfirmed": true,
+      "lastVisit": null,
+      "booked": null,
+      "bookedNote": "",
+      "followUp": {
+        "kind": "date",
+        "date": "2027-01-13",
+        "note": "2 months after 2nd PRP (2026-11-13). Bring results to Dr. Azar."
+      },
+      "snoozeUntil": null,
+      "leadDaysOverride": 21,
+      "contact": {
+        "phone": "",
+        "email": "",
+        "address": "",
+        "website": ""
+      },
+      "notes": "Control MRI after 2nd PRP for cartilage lesion, right knee."
     },
     {
       "id": "colonoscopia",
@@ -482,6 +513,16 @@
       "reason": "Gripe viral.",
       "amount": 43181,
       "notes": ""
+    },
+    {
+      "id": "v-trauma-2026-11-13",
+      "date": "2026-11-13",
+      "itemId": "traumatologo",
+      "clinic": "Clínica Meds",
+      "doctor": "Camilo Azar",
+      "reason": "2do PRP (infiltración de plaquetas), rodilla derecha — lesión de cartílago.",
+      "amount": null,
+      "notes": "Next: MRI ~2027-01-13, then control with results."
     },
     {
       "id": "v3",
