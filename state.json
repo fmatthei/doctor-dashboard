@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:31:23.000Z",
+  "updatedAt": "2026-12-13T04:12:44.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -413,11 +413,11 @@
       "dateMode": "ok",
       "created": "2026-11-27",
       "done": null,
-      "notes": "Control with Dr. Nelson Inzulza ~2 weeks after the Nov 27 surgery. No appointment needed — walk in: CAS La Dehesa, Saturdays 9–13 h, piso 2, consulta 15; or CAS Vitacura, Mondays 15–19 h, piso 11, consulta 5. Pick the day.",
+      "notes": "Control with Dr. Nelson Inzulza ~2 weeks after the Nov 27 surgery. No appointment needed — walk in: CAS La Dehesa, Saturdays 9–13 h, piso 2, consulta 15; or CAS Vitacura, Mondays 15–19 h, piso 11, consulta 5. Pick the day. Could not go on Sat Dec 12; moved to Mon Dec 14 at CAS Vitacura.",
       "doctor": "Nelson Inzulza",
-      "clinic": "CAS La Dehesa (Clínica Alemana)",
-      "booked": "2026-12-12",
-      "bookedTime": "9:00–13:00 sin hora, piso 2, consulta 15",
+      "clinic": "CAS Vitacura (Clínica Alemana)",
+      "booked": "2026-12-14",
+      "bookedTime": "15–19 h sin hora, piso 11, consulta 5 (después de Skinmed)",
       "bookedNote": "llegar directo"
     },
     {
