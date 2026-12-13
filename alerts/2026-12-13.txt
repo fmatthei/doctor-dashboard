@@ -1,2 +1,3 @@
-COUNT|1
+COUNT|2
 2026-12-13|previsit|Tomorrow: Dermatólogo 15:20, Clínica Skinmed|Walter Gubelin
+2026-12-13|previsit|Tomorrow: Post-op control, orzuelo removal 15–19 h sin hora, piso 11, consulta 5 (después de Skinmed), CAS Vitacura (Clínica Alemana)|Nelson Inzulza

@@ -1,8 +1,9 @@
-TITLE|1 overdue · 2 to book · 1 need a date · 2 upcoming
-OVERDUE|Colonoscopía|Roque Saenz, Clínica Alemana|Due 2020-12-24 — 2179 days past due (6.0 years)
-TIMETOBOOK|Chequeo General|Hernán Santibáñez, Clínica Bupa|Due 2026-12-16 — 4 days left
-TIMETOBOOK|Endocrinologo|Eugenio Arteaga, Clínica Alcántara|Due 2027-01-06 — 25 days left
-NEEDSDATE|Repeat endocrinology exams|Dr. Arteaga set a deadline — fill in the date.|Open 340 days (Endocrinologo)
-UPCOMING|Post-op control, orzuelo removal|Nelson Inzulza, CAS La Dehesa (Clínica Alemana)|2026-12-12, 9:00–13:00 sin hora, piso 2, consulta 15, llegar directo (today)
-UPCOMING|Dermatólogo|Walter Gubelin, Clínica Skinmed|2026-12-14, 15:20, Control post mole removal (3rd) (in 2 days)
-NEXTWINDOW|Resonancia rodilla derecha|2026-12-13|in 1 days
+TITLE|1 overdue · 3 to book · 1 need a date · 2 upcoming
+OVERDUE|Colonoscopía|Roque Saenz, Clínica Alemana|Due 2020-12-24 — 2180 days past due (6.0 years)
+TIMETOBOOK|Chequeo General|Hernán Santibáñez, Clínica Bupa|Due 2026-12-16 — 3 days left
+TIMETOBOOK|Resonancia rodilla derecha|Camilo Azar (orden)|Due 2027-01-03 — 21 days left
+TIMETOBOOK|Endocrinologo|Eugenio Arteaga, Clínica Alcántara|Due 2027-01-06 — 24 days left
+NEEDSDATE|Repeat endocrinology exams|Dr. Arteaga set a deadline — fill in the date.|Open 341 days (Endocrinologo)
+UPCOMING|Dermatólogo|Walter Gubelin, Clínica Skinmed|2026-12-14, 15:20, Control post mole removal (3rd) (in 1 day)
+UPCOMING|Post-op control, orzuelo removal|Nelson Inzulza, CAS Vitacura (Clínica Alemana)|2026-12-14, 15–19 h sin hora, piso 11, consulta 5 (después de Skinmed), llegar directo (in 1 day)
+NEXTWINDOW|Traumatólogo|2026-12-20|in 7 days
