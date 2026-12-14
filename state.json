@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:12:44.000Z",
+  "updatedAt": "2026-12-14T19:45:56.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -81,8 +81,8 @@
       "cadenceMonths": 12,
       "cadenceConfirmed": true,
       "lastVisit": "2026-10-23",
-      "booked": "2026-12-14",
-      "bookedNote": "Control post mole removal (3rd)",
+      "booked": null,
+      "bookedNote": "",
       "followUp": null,
       "snoozeUntil": null,
       "leadDaysOverride": null,
@@ -92,8 +92,7 @@
         "address": "Del Inca 4446, Of. 305, Las Condes (estacionamiento por Américo Vespucio Sur 430)",
         "website": ""
       },
-      "notes": "",
-      "bookedTime": "15:20"
+      "notes": ""
     },
     {
       "id": "urologo",
@@ -412,13 +411,29 @@
       "due": null,
       "dateMode": "ok",
       "created": "2026-11-27",
-      "done": null,
-      "notes": "Control with Dr. Nelson Inzulza ~2 weeks after the Nov 27 surgery. No appointment needed — walk in: CAS La Dehesa, Saturdays 9–13 h, piso 2, consulta 15; or CAS Vitacura, Mondays 15–19 h, piso 11, consulta 5. Pick the day. Could not go on Sat Dec 12; moved to Mon Dec 14 at CAS Vitacura.",
+      "done": "2026-12-14",
+      "notes": "Control with Dr. Nelson Inzulza ~2 weeks after the Nov 27 surgery. No appointment needed — walk in: CAS La Dehesa, Saturdays 9–13 h, piso 2, consulta 15; or CAS Vitacura, Mondays 15–19 h, piso 11, consulta 5. Pick the day. Could not go on Sat Dec 12; moved to Mon Dec 14 at CAS Vitacura. Done Dec 14: discharged (alta). Sun protection (sunglasses/cap) for 1 month, until ~Jan 14, to avoid scar pigmentation.",
       "doctor": "Nelson Inzulza",
       "clinic": "CAS Vitacura (Clínica Alemana)",
       "booked": "2026-12-14",
       "bookedTime": "15–19 h sin hora, piso 11, consulta 5 (después de Skinmed)",
       "bookedNote": "llegar directo"
+    },
+    {
+      "id": "a-derm-biopsy",
+      "title": "Biopsy results (additional biopsy, mole removal)",
+      "type": "result",
+      "parentId": "dermatologo",
+      "due": null,
+      "dateMode": "ok",
+      "created": "2026-12-14",
+      "done": null,
+      "notes": "Results expected Dec 16 from Dr. Gubelin (Skinmed). Tell Claude when they arrive.",
+      "booked": "2026-12-16",
+      "bookedTime": "",
+      "doctor": "Walter Gubelin",
+      "clinic": "Clínica Skinmed",
+      "bookedNote": "resultados esperados"
     },
     {
       "id": "a-endo-exams",
@@ -453,6 +468,16 @@
       "reason": "Vacuna influenza 2026.",
       "amount": null,
       "notes": ""
+    },
+    {
+      "id": "v-derm-2026-12-14",
+      "date": "2026-12-14",
+      "itemId": "dermatologo",
+      "clinic": "Clínica Skinmed",
+      "doctor": "Walter Gubelin",
+      "reason": "Tercer control post remoción de lunares: retiro de todos los puntos.",
+      "amount": null,
+      "notes": "Parches por 1 semana (hasta ~21 dic). Piscina permitida desde el 16 dic. Resultados de biopsia adicional esperados el 16 dic. Control — does not reset the cadence."
     },
     {
       "id": "v-derm-2026-11-23",
@@ -533,6 +558,16 @@
       "reason": "Control rodilla — lesión cartílago y edema óseo.",
       "amount": null,
       "notes": ""
+    },
+    {
+      "id": "v-oft-2026-12-14",
+      "date": "2026-12-14",
+      "itemId": "oftalmologo",
+      "clinic": "CAS Vitacura (Clínica Alemana)",
+      "doctor": "Nelson Inzulza",
+      "reason": "Control post-op orzuelo: alta.",
+      "amount": null,
+      "notes": "Usar lentes de sol y/o gorro al sol por 1 mes (hasta ~14 ene 2027) para evitar pigmentación de la herida. Does not reset the Oftalmólogo cadence."
     },
     {
       "id": "v-oft-2026-11-27",
