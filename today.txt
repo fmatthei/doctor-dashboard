@@ -1,7 +1,5 @@
-2026-12-13|previsit|Tomorrow: Dermatólogo 15:20, Clínica Skinmed|Walter Gubelin
-2026-12-13|previsit|Tomorrow: Post-op control, orzuelo removal 15–19 h sin hora, piso 11, consulta 5 (después de Skinmed), CAS Vitacura (Clínica Alemana)|Nelson Inzulza
-2026-12-14|dayof|Today: Dermatólogo 15:20 — Control post mole removal (3rd), Clínica Skinmed|Walter Gubelin
-2026-12-14|dayof|Today: Post-op control, orzuelo removal 15–19 h sin hora, piso 11, consulta 5 (después de Skinmed) — llegar directo, CAS Vitacura (Clínica Alemana)|Nelson Inzulza
+2026-12-15|previsit|Tomorrow: Biopsy results (additional biopsy, mole removal), Clínica Skinmed|Walter Gubelin
+2026-12-16|dayof|Today: Biopsy results (additional biopsy, mole removal) — resultados esperados, Clínica Skinmed|Walter Gubelin
 2026-12-17|bookingReminder|Reminder: Chequeo General still not booked, due Dec 16 (-1d left)|Hernán Santibáñez, Clínica Bupa
 2026-12-17|bookingReminder|Reminder: Endocrinologo still not booked, due Jan 06 (20d left)|Eugenio Arteaga, Clínica Alcántara
 2026-12-17|bookingReminder|Reminder: Resonancia rodilla derecha still not booked, due Jan 03 (17d left)|Camilo Azar (orden)

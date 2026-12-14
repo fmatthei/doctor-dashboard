@@ -1,3 +1,1 @@
-COUNT|2
-2026-12-14|dayof|Today: Dermatólogo 15:20 — Control post mole removal (3rd), Clínica Skinmed|Walter Gubelin
-2026-12-14|dayof|Today: Post-op control, orzuelo removal 15–19 h sin hora, piso 11, consulta 5 (después de Skinmed) — llegar directo, CAS Vitacura (Clínica Alemana)|Nelson Inzulza
+COUNT|0

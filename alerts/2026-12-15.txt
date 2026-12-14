@@ -1,1 +1,2 @@
-COUNT|0
+COUNT|1
+2026-12-15|previsit|Tomorrow: Biopsy results (additional biopsy, mole removal), Clínica Skinmed|Walter Gubelin
