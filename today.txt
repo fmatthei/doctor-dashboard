@@ -1,4 +1,2 @@
-2026-12-16|dayof|Today: Biopsy results (additional biopsy, mole removal) — resultados esperados, Clínica Skinmed|Walter Gubelin
-2026-12-17|bookingReminder|Reminder: Chequeo General still not booked, due Dec 16 (-1d left)|Hernán Santibáñez, Clínica Bupa
 2026-12-17|bookingReminder|Reminder: Endocrinologo still not booked, due Jan 06 (20d left)|Eugenio Arteaga, Clínica Alcántara
 2026-12-17|bookingReminder|Reminder: Resonancia rodilla derecha still not booked, due Jan 03 (17d left)|Camilo Azar (orden)
