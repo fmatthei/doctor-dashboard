@@ -1,2 +1,2 @@
-2026-12-17|bookingReminder|Reminder: Endocrinologo still not booked, due Jan 06 (20d left)|Eugenio Arteaga, Clínica Alcántara
-2026-12-17|bookingReminder|Reminder: Resonancia rodilla derecha still not booked, due Jan 03 (17d left)|Camilo Azar (orden)
+2026-12-24|bookingReminder|Reminder: Endocrinologo still not booked, due Jan 06 (13d left)|Eugenio Arteaga, Clínica Alcántara
+2026-12-24|bookingReminder|Reminder: Resonancia rodilla derecha still not booked, due Jan 03 (10d left)|Camilo Azar (orden)
