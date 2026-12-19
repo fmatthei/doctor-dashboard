@@ -1,8 +1,8 @@
 TITLE|2 overdue · 1 to confirm · 2 to book · 1 need a date
-OVERDUE|Colonoscopía|Roque Saenz, Clínica Alemana|Due 2020-12-24 — 2185 days past due (6.0 years)
-OVERDUE|Chequeo General|Hernán Santibáñez, Clínica Bupa|Due 2026-12-16 — 2 days past due (2 days)
+OVERDUE|Colonoscopía|Roque Saenz, Clínica Alemana|Due 2020-12-24 — 2186 days past due (6.0 years)
+OVERDUE|Chequeo General|Hernán Santibáñez, Clínica Bupa|Due 2026-12-16 — 3 days past due (3 days)
 DIDYOUGO|Biopsy results (additional biopsy, mole removal)|Walter Gubelin, Clínica Skinmed|Booked 2026-12-16 — did the visit happen?
-TIMETOBOOK|Resonancia rodilla derecha|Camilo Azar (orden)|Due 2027-01-03 — 16 days left
-TIMETOBOOK|Endocrinologo|Eugenio Arteaga, Clínica Alcántara|Due 2027-01-06 — 19 days left
-NEEDSDATE|Repeat endocrinology exams|Dr. Arteaga set a deadline — fill in the date.|Open 346 days (Endocrinologo)
-NEXTWINDOW|Traumatólogo|2026-12-20|in 2 days
+TIMETOBOOK|Resonancia rodilla derecha|Camilo Azar (orden)|Due 2027-01-03 — 15 days left
+TIMETOBOOK|Endocrinologo|Eugenio Arteaga, Clínica Alcántara|Due 2027-01-06 — 18 days left
+NEEDSDATE|Repeat endocrinology exams|Dr. Arteaga set a deadline — fill in the date.|Open 347 days (Endocrinologo)
+NEXTWINDOW|Traumatólogo|2026-12-20|in 1 days
