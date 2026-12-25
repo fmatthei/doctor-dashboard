@@ -1,0 +1,2 @@
+COUNT|1
+2027-01-07|bookingReminder|Reminder: Traumatólogo still not booked, due Jan 10 (3d left)|Camilo Azar, Clínica Meds
