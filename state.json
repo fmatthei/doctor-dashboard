@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T19:45:56.000Z",
+  "updatedAt": "2026-12-29T18:02:49.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -427,8 +427,8 @@
       "due": null,
       "dateMode": "ok",
       "created": "2026-12-14",
-      "done": null,
-      "notes": "Results expected Dec 16 from Dr. Gubelin (Skinmed). Tell Claude when they arrive.",
+      "done": "2026-12-29",
+      "notes": "Results expected Dec 16 from Dr. Gubelin (Skinmed). Tell Claude when they arrive. Reported 2026-12-29: biopsy result fine; Dr. Gubelin discharged (alta) from the mole-removal follow-up.",
       "booked": "2026-12-16",
       "bookedTime": "",
       "doctor": "Walter Gubelin",
