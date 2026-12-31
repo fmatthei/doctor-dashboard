@@ -1,3 +1,4 @@
 2026-12-31|bookingReminder|Reminder: Endocrinologo still not booked, due Jan 06 (6d left)|Eugenio Arteaga, Clínica Alcántara
 2026-12-31|bookingReminder|Reminder: Traumatólogo still not booked, due Jan 10 (10d left)|Camilo Azar, Clínica Meds
-2026-12-31|bookingReminder|Reminder: Resonancia rodilla derecha still not booked, due Jan 03 (3d left)|Camilo Azar (orden)
+2027-01-02|previsit|Tomorrow: Resonancia rodilla derecha 12:20, Clínica MEDS La Dehesa|Camilo Azar (orden)
+2027-01-03|dayof|Today: Resonancia rodilla derecha 12:20, Clínica MEDS La Dehesa|Camilo Azar (orden)

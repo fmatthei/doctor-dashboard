@@ -1,1 +1,2 @@
-COUNT|0
+COUNT|1
+2027-01-02|previsit|Tomorrow: Resonancia rodilla derecha 12:20, Clínica MEDS La Dehesa|Camilo Azar (orden)
