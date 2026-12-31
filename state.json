@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:02:49.000Z",
+  "updatedAt": "2026-12-31T16:59:13.000Z",
   "settings": {
     "tz": "America/Santiago",
     "leadFraction": 0.25,
@@ -264,12 +264,12 @@
       "kind": "exam",
       "name": "Resonancia rodilla derecha",
       "spec": "Imagenología",
-      "clinic": "",
+      "clinic": "Clínica MEDS La Dehesa",
       "doctor": "Camilo Azar (orden)",
       "cadenceMonths": null,
       "cadenceConfirmed": true,
       "lastVisit": "2026-11-03",
-      "booked": null,
+      "booked": "2027-01-03",
       "bookedNote": "",
       "followUp": {
         "kind": "date",
@@ -284,7 +284,8 @@
         "address": "",
         "website": ""
       },
-      "notes": "Control MRI after 2nd PRP for cartilage lesion, right knee. lastVisit = date of the 2nd PRP (start of the 2-month wait), not a previous MRI."
+      "notes": "Control MRI after 2nd PRP for cartilage lesion, right knee. lastVisit = date of the 2nd PRP (start of the 2-month wait), not a previous MRI. Booked 2026-12-31: Resonador 1 - LDS.",
+      "bookedTime": "12:20"
     },
     {
       "id": "colonoscopia",
